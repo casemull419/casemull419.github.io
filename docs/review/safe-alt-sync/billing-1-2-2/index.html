@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="robots" content="noindex">
+<title>Safe Alt Sync · Billing fix (review item 1.2.2)</title>
+<link rel="stylesheet" href="../../../assets/legal.css">
+<style>figure{margin:1.5rem 0}figure img{width:100%;height:auto;border:1px solid rgba(127,127,127,.3);border-radius:8px}figcaption{margin-top:.5rem}</style>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="../../../">Casemull <span>·</span> Legal</a>
+</header>
+<main>
+  <article class="card">
+    <h1>Safe Alt Sync: Pro plan recognised after reinstall</h1>
+    <p>Fix for App Store review item 1.2.2 (Implement Shopify App Pricing correctly). Recorded on 28 November 2026 on a development store against the live app (safe-alt-sync.vercel.app). The store admin is set to Vietnamese, so Shopify's own pages and the app UI appear in Vietnamese.</p>
+    <p><strong>Cause:</strong> on development stores, Shopify approves the Pro Plan as a free test charge, so the subscription reports a price of $0. The app only treated subscriptions priced above $0 as Pro. It now identifies the plan by its managed-pricing name ("Pro Plan"), so an approved Pro subscription is shown as the current plan whatever price is reported.</p>
+    <p><strong>Steps:</strong> uninstall the app, reinstall it, choose Pro Plan on Shopify's hosted pricing page, approve the charge, return to the app.</p>
+
+    <figure>
+      <img src="1-after-reinstall-free.jpg" alt="Dashboard after reinstall showing FREE TIER, 18 of 50 images">
+      <figcaption>1. After uninstalling and reinstalling, the app correctly shows the Free tier ("FREE TIER", 18 / 50 images).</figcaption>
+    </figure>
+    <figure>
+      <img src="2-approve-pro-test-charge.jpg" alt="Shopify hosted approval page for Pro Plan as a free test charge">
+      <figcaption>2. Shopify's hosted approval page for the Pro Plan ("Free to test", subscription details: Free). The charge is approved.</figcaption>
+    </figure>
+    <figure>
+      <img src="3-dashboard-pro.jpg" alt="Dashboard after approval showing PRO ($4.99/month), unlimited images">
+      <figcaption>3. Shopify returns to the app; the dashboard now shows "PRO ($4.99/month)" with unlimited images.</figcaption>
+    </figure>
+    <figure>
+      <img src="4-plans-pro-current.jpg" alt="Plans page showing Pro Plan as Current Plan (Active) and Free offering downgrade">
+      <figcaption>4. Plans page: Pro is marked "Current Plan" and its button reads "Current Plan (Active)"; the Free card now offers "Downgrade to Free".</figcaption>
+    </figure>
+  </article>
+</main>
+<footer>
+  <span>© 2026 Casemull</span>
+  <span><a href="mailto:casemull419@gmail.com">casemull419@gmail.com</a></span>
+</footer>
+</body>
+</html>
